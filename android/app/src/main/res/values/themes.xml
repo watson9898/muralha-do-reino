@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muralha do Reino</string>
+    <style name="Theme.Muralha" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/janela</item>
+    </style>
+    <color name="janela">#1F2A1C</color>
+    <color name="icone_fundo">#2F5D3A</color>
+</resources>
