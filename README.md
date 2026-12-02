@@ -7,7 +7,18 @@ Jogo de defesa de torres para Android, original, feito para uso pessoal, sem an�
 - Herói controlado: toque no chão para andar, GIRAR (golpe em volta que acerta todos perto) e TEMPESTADE (carrega matando inimigos; raios e meteoros matam todos os inimigos comuns da arena e tiram 30% da vida dos chefes).
 - 4 torres com 4 níveis; Reino com 6 construções; Loja com armas, armaduras, elmos, capas e cores.
 
-## Build
+## Versão web (iPhone e Android)
+
+Abra https://muralha-do-reino.app-rotina.workers.dev no navegador.
+- iPhone: Safari → Compartilhar → Adicionar à Tela de Início.
+- Android: Chrome → menu ⋮ → Instalar app (ou Adicionar à tela inicial).
+
+Funciona sem internet depois da primeira abertura. O progresso fica salvo no próprio aparelho.
+As fases 1 a 10 são iguais às do APK; da 11 em diante o mapa é sorteado de outro jeito.
+
+Código em `web/` (JavaScript puro, sem dependências). Publicar: `npx wrangler deploy`.
+
+## Build Android
 
 ```
 cd android

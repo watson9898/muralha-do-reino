@@ -13,3 +13,4 @@ historico/
 .claude/
 *.lnk
 _planejamento_local/
+.wrangler/
